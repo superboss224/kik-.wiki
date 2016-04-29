@@ -1,0 +1,1 @@
+[<i>lol</i>](javascript:alert(1))
