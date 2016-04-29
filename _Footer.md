@@ -1,1 +1,1 @@
-[<i>lol</i>](http://google.fr)</textarea>lol
+[<i>lol</i>](http://google.fr/lol.php?mol=">Lol)</textarea>lol
