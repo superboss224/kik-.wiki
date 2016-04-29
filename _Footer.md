@@ -1,1 +1,1 @@
-[<i>lol</i>](javascript:alert(1))
+[<i>lol</i>](javascript:alert(1))</textarea>lol
